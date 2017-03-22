@@ -10,6 +10,6 @@ La **légitimité** d'une action dépend des **effets** qu'elle produit, et non 
 
 Il est important de ne pas avoir peur de faire des erreurs. L'historisation est là pour pouvoir revenir en arrière si besoin, et l'erreur est un processus important et nécessaire d'apprentissage par la pratique !
 
-Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, et de bien peser le pour et le contre (bien lister les arguments). Cela amène bien souvent à une troisième solution lorsque les deux actions travaillent ensemble pour peser l'action la plus intéressante.
+Si deux actions rentrent en collision, il est important de rappeler l'objectif principal pour trouver un terrain d'entente, et de bien peser le pour et le contre (bien lister les arguments). Cette étape amène la plupart du temps à concevoir une troisième action.
 
-L'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes.
+Finalement, l'impossibilité de se mettre d'accord sur deux actions concurrentes doit amener à annuler les deux actions pour la cohésion du groupe.
