@@ -69,4 +69,6 @@ Il est important de **ne pas avoir peur de faire des erreurs**. L'historisation 
 
 Si **des actions rentrent en concurrence**, il est important de **rappeler l'objectif principal et global** pour trouver un terrain d'entente, afin de trouver un terrain d'entente qui n'est pas de faire son action, mais bien de parvenir à l'objectif final.
 
-**L'impossibilité de se mettre d'accord sur deux actions concurrentes** doit amener à **annuler les deux actions ou d'en créer une troisième qui s'inspire des actions concurrentes**.
+Une fois l'objectif final partagé, il est proposé de bien comparer les arguments pour et contre des actions concurrentes. Cela permet de se concentrer sur l'action la plus intéressante pour réaliser **l'objectif final**.
+
+Cet exercice amène le plus souvent à créer une troisième action qui sera composée des contributeurs des deux actions précédentes.
