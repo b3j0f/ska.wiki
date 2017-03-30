@@ -40,9 +40,9 @@ Une réunion doit successivement présenter les sujets suivant dans l'ordre prop
 ## Rôles :
 - scribe : pour retranscrire la réunion (traces, traces, traces) !
 - animateur :
- + personne qui doit veiller à juste citer les sujets de la réunion, et ne pas sortir des sujets
- + Il doit faire en sorte que la réunion reste informelle et ne doit pas se transformer dans la réalisation d'action ! Les actions doivent se faire en dehors de la réunion ! Quitte à clore la réunion pour ne pas mélanger le fonctionnement de la stigmergie et les fonctionnements des actions qui en découlent
- + Il est important de choisir un animateur différent par réunion, afin que ce rôle devienne naturellement l'affaire de tous. Son rôle étant très simple, plus il y aura de réunion, et plus son rôle sera facilité par d'anciens animateurs qui veilleront au bon déroulement de la réunion
+  - personne qui doit veiller à juste citer les sujets de la réunion, et ne pas sortir des sujets
+  - Il doit faire en sorte que la réunion reste informelle et ne doit pas se transformer dans la réalisation d'action ! Les actions doivent se faire en dehors de la réunion ! Quitte à clore la réunion pour ne pas mélanger le fonctionnement de la stigmergie et les fonctionnements des actions qui en découlent
+  - Il est important de choisir un animateur différent par réunion, afin que ce rôle devienne naturellement l'affaire de tous. Son rôle étant très simple, plus il y aura de réunion, et plus son rôle sera facilité par d'anciens animateurs qui veilleront au bon déroulement de la réunion
 
 Le modèle stigmergique poussant à l'autonomie, les actions qui en découlent sont moins importants que la prise de connaissance de l'organisation et des outils, car ils pourront toujours être travaillés et approfondis entre deux réunions, à l'aide d'une maitrise de l'organisation et des outils.
 
