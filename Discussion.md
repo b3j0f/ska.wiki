@@ -35,10 +35,15 @@ Une réunion doit successivement présenter les sujets suivant dans l'ordre prop
 1. l'organisation : le projet n'avancera pas sans cadre et sans objectif global commun
 - les outils : se mettre d'accord sur les moyens techniques pour avancer ensemble en dehors de la réunion
 - les actions : il est important de profiter de la réunion pour mettre à jour les avancements des actions (mettre à la poubelle les actions qui n'avancent plus, pousser à terminer les actions presque terminées, etc.)
-- les sujets de la réunion
+- appel à de l'énergie pour faire avancer des actions
 
-Et utiliser un scribe pour retranscrire la réunion (traces, traces, traces) !
+## Rôles :
+- scribe : pour retranscrire la réunion (traces, traces, traces) !
+- animateur :
+ + personne qui doit veiller à juste citer les sujets de la réunion, et ne pas sortir des sujets
+ + Il doit faire en sorte que la réunion reste informelle et ne doit pas se transformer dans la réalisation d'action ! Les actions doivent se faire en dehors de la réunion ! Quitte à clore la réunion pour ne pas mélanger le fonctionnement de la stigmergie et les fonctionnements des actions qui en découlent
+ + Il est important de choisir un animateur différent par réunion, afin que ce rôle devienne naturellement l'affaire de tous. Son rôle étant très simple, plus il y aura de réunion, et plus son rôle sera facilité par d'anciens animateurs qui veilleront au bon déroulement de la réunion
 
-Le modèle stigmergique poussant à l'autonomie, les sujets de la réunion sont moins importants que la prise de connaissance de l'organisation et des outils, car ils pourront toujours être travaillés et approfondis entre deux réunions, à l'aide d'une maitrise de l'organisation et des outils.
+Le modèle stigmergique poussant à l'autonomie, les actions qui en découlent sont moins importants que la prise de connaissance de l'organisation et des outils, car ils pourront toujours être travaillés et approfondis entre deux réunions, à l'aide d'une maitrise de l'organisation et des outils.
 
 > Il est important d'avoir des individus un maximum autonomes dans un collectif peu structuré, sinon, le projet va tendre vers un noyau dur d'individus qui vont accaparer la connaissance de par leur implication disproportionnée par rapport à d'autres personnes qui se retrouveront rapidement découragées. Et au final, ce noyau va doucement s'épuiser ou rejoindre un modèle décisionnel et structuré en hiérarchie ou en coopération, pour reproduire les mêmes schémas de société actuel, qui sont déjà progressivement dépassés par l'open-source.
